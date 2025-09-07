@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Decor X Store</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      background-color: #fcfbf9;
+      color: #444;
+      font-family: 'Times New Roman', Times, serif;
+    }
+
+    /* HERO */
+    .hero {
+      background: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=80') center/cover no-repeat;
+      height: 90vh;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.4); /* dark overlay for readable text */
+    }
+
+    .hero-text {
+      position: relative;
+      z-index: 1;
+      text-align: center;
+      color: white;
+    }
+
+    .hero-text h1 {
+      font-size: 3rem;
+      font-weight: 700;
+      text-shadow: 0 2px 6px rgba(0, 0, 0, 0.6);
+    }
+
+    .hero-text p {
+      font-size: 1.25rem;
+      margin-top: 1rem;
+      text-shadow: 0 2px 6px rgba(0, 0, 0, 0.6);
+    }
+
+    .card:hover {
+      box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+      transform: translateY(-0.25rem);
+      transition: all 0.3s;
+    }
+
+   .navbar-nav .nav-link:hover {
+    color: #FFC107; /* Example: change text color on hover */
+}
+
+  
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">Decor X</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+        data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#products">Products</a></li>
+          <li class="nav-item"><a class="nav-link" href="#offers">Offers</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#newsletter">Subscribe</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header id="home" class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-text px-3">
+      <h1>Elevate Your Space</h1>
+      <p>Explore our curated collection of premium home decor pieces.</p>
+      <a href="#products" class="btn btn-warning btn-lg mt-3">Shop Now</a>
+    </div>
+  </header>
+
+  <!-- PRODUCTS -->
+  <section id="products" class="py-5">
+    <div class="container">
+      <h2 class="text-center fw-bold mb-4">Featured Products</h2>
+      <div class="row g-4">
+        <!-- Product Card -->
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="card h-100">
+            <img src="./images/t2.jpg"
+              class="card-img-top" alt="Product 1">
+            <div class="card-body text-center">
+              <h5 class="card-title">Modern Vase</h5>
+              <a href="#" class="btn btn-warning mt-2">Buy Now : ₹2,000</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="card h-100">
+            <img src="./images/t3.jpg"
+              class="card-img-top" alt="Product 2">
+            <div class="card-body text-center">
+              <h5 class="card-title">Wooden Lamp</h5>
+               <a href="#" class="btn btn-warning mt-2">Buy Now : ₹2,500</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="card h-100">
+            <img src="./images/t8.jpg"
+              class="card-img-top" alt="Product 2">
+            <div class="card-body text-center">
+              <h5 class="card-title">Neon Light</h5>
+              <a href="#" class="btn btn-warning mt-2">Buy Now : ₹1,000</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="card h-100">
+            <img src="./images/t4.jpg"
+              class="card-img-top" alt="Product 3">
+            <div class="card-body text-center">
+              <h5 class="card-title">Decorative Shelf</h5>
+              <a href="#" class="btn btn-warning mt-2">Buy Now : ₹3,800</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="card h-100">
+            <img src="./images/t9.jpg"
+              class="card-img-top" alt="Product 2">
+            <div class="card-body text-center">
+              <h5 class="card-title">Vintage</h5>
+              <a href="#" class="btn btn-warning mt-2">Buy Now : ₹8,500</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="card h-90">
+            <img src="./images/t66.jpg"
+              class="card-img-top" alt="Product 2">
+            <div class="card-body text-center">
+              <h5 class="card-title">Dream Catcher</h5>
+              <a href="#" class="btn btn-warning mt-2">Buy Now : ₹900</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="card h-100">
+            <img src="./images/t7.jpg"
+              class="card-img-top" alt="Product 2">
+            <div class="card-body text-center">
+              <h5 class="card-title">Wall Sticker</h5>
+              <a href="#" class="btn btn-warning mt-2">Buy Now : ₹500</a>
+            </div>
+          </div>
+        </div>   
+        <div class="col-sm-6 col-md-4 col-lg-3">
+          <div class="card h-100">
+            <img src="./images/t5.jpg"
+              class="card-img-top" alt="Product 4">
+            <div class="card-body text-center">
+              <h5 class="card-title">Art Frame</h5>
+              <a href="#" class="btn btn-warning mt-2">Buy Now : ₹1,600</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="offers" class="py-5" style="background-color: #f3cc57; color: #343a40;">
+    <div class="container text-center">
+      <h2 class="fw-bold mb-3">Limited Time Offer!</h2>
+      <p class="mb-4">Get up to 30% off on selected home decor items. Make your space cozy and stylish.</p>
+      <a href="#products" class="btn btn-dark btn-lg">Shop Now</a>
+    </div>
+  </section>
+
+<!-- ABOUT -->
+<section id="about" class="py-5 bg-secondary">
+  <div class="container d-flex justify-content-center">
+    <div class="bg-dark rounded-4 shadow-lg p-5 text-center text-white" style="max-width: 700px;">
+      <h2 class="fw-bold mb-4" style="font-size: 2.5rem;">About Decor X</h2>
+      <p class="mb-0" style="font-size: 1.2rem;">
+        Decor X brings you elegant and thoughtfully designed home decor. Each piece is handpicked to add personality and warmth to your space.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- DECOR X CHANNEL -->
+<section id="newsletter" class="py-5 bg-dark text-white">
+  <div class="container text-center">
+    <h2 class="fw-bold mb-3">Join the Decor X Channel</h2>
+    <p class="mb-4">Stay updated with the latest decor trends and exclusive offers.</p>
+    <form class="row g-2 justify-content-center">
+      <div class="col-auto">
+        <input type="email" class="form-control form-control-lg" placeholder="Enter your email" required>
+      </div>
+      <div class="col-auto">
+        <button type="submit" class="btn btn-warning btn-lg">Subscribe</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="contact" class="py-5" style="background-color: #343a40; color: white;">
+  <div class="container">
+    <div class="row text-center text-md-start">
+      
+      <!-- Logo & About -->
+      <div class="col-md-4 mb-4">
+        <h5 class="fw-bold">Decor X</h5>
+        <p>Elegant and thoughtfully designed home decor to elevate your space.</p>
+      </div>
+      
+      <!-- Quick Links -->
+      <div class="col-md-4 mb-4">
+        <h6 class="fw-bold">Quick Links</h6>
+        <ul class="list-unstyled">
+          <li><a href="#home" class=" text-decoration-none">Home</a></li>
+          <li><a href="#products" class=" text-decoration-none">Products</a></li>
+          <li><a href="#about" class=" text-decoration-none">About</a></li>
+          <li><a href="#contact" class=" text-decoration-none">Contact</a></li>
+        </ul>
+      </div>
+      
+      <!-- Contact Info -->
+      <div class="col-md-4 mb-4">
+        <h6 class="fw-bold">Contact Us</h6>
+        <p class="mb-1">22nd Street, Homesville</p>
+        <p class="mb-1">Phone: 7238192890</p>
+        <p class="mb-0">Email: decorx@gmail.com</p>
+      </div>
+      
+    </div>
+    <hr class="border-light">
+    <p class="text-center small mb-0">© 2025 Decor X. All rights reserved.</p>
+  </div>
+</footer>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js">
+  </script>
+</body>
+</html>
